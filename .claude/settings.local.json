@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find src/main/java/com/example/demo src/main/resources/db src/test/java/com/example/demo -type d -empty -exec touch {}/.gitkeep \\\\;)"
+    ]
+  }
+}
