@@ -100,6 +100,15 @@ com.example.demo/
 - **No mocking of the database** in integration tests — always use Testcontainers.
 - Test class naming: `<ClassName>Test` for unit, `<ClassName>IT` for integration.
 
+## TDD Requirement
+
+Every change or new feature **must** include tests before the task is considered done:
+
+1. Write or update **unit tests** (`<ClassName>Test`) covering the service layer logic.
+2. Write or update **integration tests** (`<ClassName>IT`) covering the full flow with real infrastructure via Testcontainers.
+3. After implementation, **run the tests** with `./mvnw test` (unit) and `./mvnw verify` (integration) and confirm they pass.
+4. Do **not** mark a task complete if tests are failing — fix the code or the test first.
+
 ---
 
 ## README Rules
